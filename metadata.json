@@ -1,0 +1,8 @@
+{
+  "name": "Grokbots 3D Gallery",
+  "description": "גלריית תלת-ממד פתוחה ללא קוד בסגנון Grokbots עם עבודות מרחפות לפי נושאים וסוגים והעלאה וסנכרון ישיר מול Google Drive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
